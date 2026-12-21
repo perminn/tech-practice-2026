@@ -87,7 +87,7 @@ bottom_frame = tk.Frame(root)
 bottom_frame.grid(row=1, column=1, sticky='ew', padx=5, pady=5)
 
 for i, col in enumerate(num_cols):
-    btn = tk.Button(bottom_frame, text=col, command=lambda c=col: set_x(c))
+    btn = tk.Button(bottom_frame, text=col, wraplength=95, command=lambda c=col: set_x(c))
     btn.grid(row=0, column=i, sticky='nsew', padx=1)
     bottom_frame.columnconfigure(i, weight=1)
 
