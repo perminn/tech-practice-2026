@@ -46,6 +46,7 @@ def draw_graph():
         max_c = max(counts) if len(counts) > 0 and max(counts) > 0 else 1
         for c, p in zip(counts, patches):
             p.set_facecolor(cmap(c / max_c))
+        ax.bar_label(patches, fmt='%d')
         ax.set_xlabel(current_x)
         ax.set_ylabel(current_y)
 
