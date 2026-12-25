@@ -180,7 +180,8 @@ def on_right_click(event):
 
 def on_ctrl_key(event):
     global current_img, prev_img
-    if event.keysym.lower() == 'z':
+    # keycode 90 нужен, чтобы Ctrl+Z работал и при русской раскладке
+    if event.keysym.lower() == 'z' or event.keycode == 90:
         if not is_mouse_down and prev_img is not None:
             current_img = prev_img
             prev_img = None
