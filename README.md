@@ -26,3 +26,10 @@
 
 ```bash
 pip install pandas matplotlib pillow
+
+Запуск любого из модулей выполняется из корневой папки проекта (рядом с dataset.csv):
+
+python dataset.py
+python data_scatter.py
+python data_visual.py
+python data_draw.py
